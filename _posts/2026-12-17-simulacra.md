@@ -5,8 +5,7 @@ author: Edwin Choate
 date: 2026-12-17
 ---
 
-A _simulacrum_ (n.) is a copy, an image, a representation; an insubstantial form or semblance of something. 
-Hide original message
+A _simulacrum_ (n.) is a copy, an image, a representation; an insubstantial form or semblance of something.
 
 According to Merriam-Webster, "There is more than a crumb of similarity between simulacrum and simulate: both words come from simulāre, a Latin verb meaning 'to pretend, produce a fraudulent imitation of, imitate.'"
 
